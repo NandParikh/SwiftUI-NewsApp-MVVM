@@ -1,3 +1,6 @@
+
+https://github.com/user-attachments/assets/59d945e2-675f-4e04-98ce-333ced7a115a
+
 # 🗞️ SwiftUI News App (MVVM Architecture)
 
 ---
